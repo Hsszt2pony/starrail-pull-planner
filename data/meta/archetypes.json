@@ -1,0 +1,443 @@
+[
+  {
+    "id": "elation_fleet",
+    "name": "4.x 欢愉战舰体系",
+    "tier": "active",
+    "era": "4.x 现役主力",
+    "min_viable_gold": 4,
+    "min_dominant_gold": 8,
+    "min_core_slots_required": 3,
+    "description": "当前 4.8 顶级现役深渊主力战舰，围绕星神★阿哈、银狼LV.999、爻光、真珠/火花形成高速「阿哈时刻」连动爆发。",
+    "slots": [
+      {
+        "role_label": "核心轴心 / 阿哈核",
+        "required": true,
+        "core_ids": ["1511", "1506", "1505", "1513"],
+        "fallback_ids": ["1501"],
+        "investment_note": "星神★阿哈或银狼LV.999为核心爆发引擎，2 魂后进入 T0 顶级统治区"
+      },
+      {
+        "role_label": "二号欢愉C / 连动核",
+        "required": false,
+        "core_ids": ["1511", "1506", "1501", "1505", "1513"],
+        "fallback_ids": ["8009"],
+        "investment_note": "纯欢愉 4 人连动循环最丝滑（星神★阿哈 + 银狼LV.999 + 爻光 + 真珠/火花）"
+      },
+      {
+        "role_label": "核心欢愉专拐",
+        "required": true,
+        "core_ids": ["1502"],
+        "fallback_ids": ["1512", "8009", "1403"],
+        "investment_note": "爻光提供欢愉度、笑点与全属性穿透并能拉动阿哈时刻，几乎刚需"
+      },
+      {
+        "role_label": "欢愉生存 / 副核",
+        "required": false,
+        "core_ids": ["1503", "1513"],
+        "fallback_ids": ["1409", "1414", "1304"],
+        "investment_note": "真珠或 4.8 下半复刻砂金•戏浪兼顾生存与欢愉循环"
+      }
+    ]
+  },
+  {
+    "id": "zzz_basic_burst",
+    "name": "4.8 艾莲•耀嘉音普攻队",
+    "tier": "active",
+    "era": "4.8 联动主推",
+    "min_viable_gold": 3,
+    "min_dominant_gold": 6,
+    "min_core_slots_required": 3,
+    "description": "4.8 绝区零联动 T0 短轴强普爆发队，以免费白送的耀嘉音结界托举艾莲，搭配 4.8 上半复刻知更鸟•晴歌成型极快。",
+    "slots": [
+      {
+        "role_label": "核心强普主C",
+        "required": true,
+        "core_ids": ["1514"],
+        "fallback_ids": [],
+        "investment_note": "艾莲（4.8 全版本联动 UP），0+1 即可发挥极强短轴爆发"
+      },
+      {
+        "role_label": "专属普攻同谐",
+        "required": true,
+        "core_ids": ["1515"],
+        "fallback_ids": [],
+        "investment_note": "耀嘉音（4.8 活动免费白送本体），结界易伤+普攻增伤，1 魂补 24% 普攻真伤"
+      },
+      {
+        "role_label": "泛用大拐",
+        "required": false,
+        "core_ids": ["1512"],
+        "fallback_ids": ["1403", "1415", "1507", "1313"],
+        "investment_note": "知更鸟•晴歌（4.8 上半复刻至 1/13）为官方首选二拐"
+      },
+      {
+        "role_label": "现役生存位",
+        "required": false,
+        "core_ids": ["1409", "1414", "1503"],
+        "fallback_ids": ["1217", "1222", "1304"],
+        "investment_note": "风堇 / 丹恒•腾荒 / 真珠均可稳保短轴爆发"
+      }
+    ]
+  },
+  {
+    "id": "finality_reverse_break",
+    "name": "5.0 终末•逆击破队（前瞻）",
+    "tier": "active",
+    "era": "5.0 测试服前瞻",
+    "min_viable_gold": 3,
+    "min_dominant_gold": 6,
+    "min_core_slots_required": 2,
+    "description": "5.0 新星球「无名域」主推终末体系：以流萤•末光为核心，搭配免费开拓者•终末、大丽花/失乡客与 5.0 加强灵砂（测试服数据以正式服为准）。",
+    "slots": [
+      {
+        "role_label": "核心终末主C",
+        "required": true,
+        "core_ids": ["1601"],
+        "fallback_ids": [],
+        "investment_note": "[5.0 测试服] 流萤•末光，预计 2027 年 2 月上旬上线，开启逆击破新世代"
+      },
+      {
+        "role_label": "终末免费搭档",
+        "required": false,
+        "core_ids": ["8011"],
+        "fallback_ids": ["1602"],
+        "investment_note": "[5.0 测试服] 开拓者•终末主线免费解锁，注意与其他命途开拓者上场互斥"
+      },
+      {
+        "role_label": "核心体系拐",
+        "required": false,
+        "core_ids": ["1321", "1602", "1512"],
+        "fallback_ids": ["1507", "1403", "1303"],
+        "investment_note": "大丽花、5.0 新同谐失乡客或知更鸟•晴歌均为官方推荐强力辅助"
+      },
+      {
+        "role_label": "契合生存位",
+        "required": false,
+        "core_ids": ["1222", "1409"],
+        "fallback_ids": ["1414", "1503", "1301"],
+        "investment_note": "灵砂（5.0 测试服加强名单）为官方推荐首选生存位"
+      }
+    ]
+  },
+  {
+    "id": "fate_archer_rin",
+    "name": "4.x 红A•远坂凛联动队",
+    "tier": "active",
+    "era": "4.x 现代联动",
+    "min_viable_gold": 4,
+    "min_dominant_gold": 7,
+    "min_core_slots_required": 2,
+    "description": "Archer + 远坂凛为核心的低金性价比直伤联动队，配现代拉条/产点拐与丹恒•腾荒，在常规深渊与「我见奇旅」表现稳健。",
+    "slots": [
+      {
+        "role_label": "核心主C",
+        "required": true,
+        "core_ids": ["1015"],
+        "fallback_ids": ["1509", "1510", "1504"],
+        "investment_note": "Archer（红A）1 魂+专武已有扎实单点与爆发底子"
+      },
+      {
+        "role_label": "联动双核副C",
+        "required": false,
+        "core_ids": ["1508"],
+        "fallback_ids": ["1313", "1403"],
+        "investment_note": "远坂凛与红A循环高度契合，双核补足对群短板"
+      },
+      {
+        "role_label": "核心增伤/产点拐",
+        "required": false,
+        "core_ids": ["1306", "1512", "1602"],
+        "fallback_ids": ["1403", "1313"],
+        "investment_note": "花火提供大量战技点与拉条完美契合红A，知更鸟•晴歌或 5.0 失乡客可进一步抬上限"
+      },
+      {
+        "role_label": "现役生存位",
+        "required": false,
+        "core_ids": ["1414", "1409"],
+        "fallback_ids": ["1503", "1304", "1217"],
+        "investment_note": "丹恒•腾荒（可跨命途带 635 高白值 5★ 光锥吃攻击盾量）或风堇保底生存"
+      }
+    ]
+  },
+  {
+    "id": "ex_rank_dhil",
+    "name": "奇缘•龙丹强普体系（高魂奇缘翻身队）",
+    "tier": "active",
+    "era": "奇缘星魂翻身",
+    "min_viable_gold": 6,
+    "min_dominant_gold": 9,
+    "min_core_slots_required": 3,
+    "description": "解锁奇缘星魂《沧溟间，月落潮平》后的高魂丹恒•饮月体系（每耗 5 点触发 240% 增伤 + 500% 群攻普攻追击）；需在 Box 中点亮「奇缘星魂」并配合 2+1/3+1 龙丹与高配拉条/产点强拐方可担任现役二三队。",
+    "slots": [
+      {
+        "role_label": "奇缘强普主C",
+        "required": true,
+        "require_ex_rank": true,
+        "core_ids": ["1213"],
+        "fallback_ids": [],
+        "investment_note": "丹恒•饮月必须解锁奇缘星魂，建议 2+1 及以上起步"
+      },
+      {
+        "role_label": "拉条 / 回能核心拐",
+        "required": true,
+        "core_ids": ["1313", "1306"],
+        "fallback_ids": ["1512"],
+        "investment_note": "0+1 星期日（回能产点）或 1 魂花火（高频耗点触发奇缘追击）"
+      },
+      {
+        "role_label": "二号全队强拐",
+        "required": false,
+        "core_ids": ["1309", "1512", "1515"],
+        "fallback_ids": ["1403", "1306", "1313"],
+        "investment_note": "2+1 知更鸟（24%抗穿+全队拉条+16%提速）上限最高；0+0 耀嘉音可作奇旅分兵平替"
+      },
+      {
+        "role_label": "回能 / 产点生存",
+        "required": false,
+        "core_ids": ["1217", "1414", "1409"],
+        "fallback_ids": ["1203", "1304", "1222"],
+        "investment_note": "1 魂藿藿提供全队回能与产点优化，丹恒•腾荒/罗刹同样契合"
+      }
+    ]
+  },
+  {
+    "id": "castorice_mem_3x",
+    "name": "3.x 遐蝶记忆战舰（跨版本高门槛）",
+    "tier": "active",
+    "era": "3.x 后期（膨胀高门槛）",
+    "min_viable_gold": 6,
+    "min_dominant_gold": 9,
+    "min_core_slots_required": 3,
+    "description": "完整体为「遐蝶 + 长夜月 + 昔涟 + 风堇」。在 4.8/5.0 血量膨胀下必须核心拼图 ≥3/4 且全队有效金数 ≥6 金才具备现役战力；0+0 遐蝶配 0+0 缇宝/记忆主属于残阵，已被深渊淘汰。",
+    "slots": [
+      {
+        "role_label": "核心记忆主C",
+        "required": true,
+        "core_ids": ["1407"],
+        "fallback_ids": [],
+        "investment_note": "遐蝶跨版本作战至少需 0+1 起步，0+0 在 4.8 深渊输出明显不足"
+      },
+      {
+        "role_label": "专属记忆副核",
+        "required": true,
+        "core_ids": ["1413"],
+        "fallback_ids": ["8007"],
+        "investment_note": "长夜月为记忆舰队核心拼图，单靠免费记忆主在 4.8 数值差距巨大"
+      },
+      {
+        "role_label": "专属记忆大拐",
+        "required": true,
+        "core_ids": ["1415"],
+        "fallback_ids": ["1512", "1403", "1313"],
+        "investment_note": "昔涟为核心售后；0+0 缇宝/星期日难以弥补跨大版本数值差"
+      },
+      {
+        "role_label": "专属烧血生存",
+        "required": true,
+        "core_ids": ["1409"],
+        "fallback_ids": ["1414", "1222", "1301"],
+        "investment_note": "风堇是遐蝶记忆队最刚需的充能与烧血引擎，缺风堇体验与上限断崖下跌"
+      }
+    ]
+  },
+  {
+    "id": "phainon_3x",
+    "name": "3.x 白厄单核队（跨版本高门槛）",
+    "tier": "active",
+    "era": "3.x 后期（膨胀高门槛）",
+    "min_viable_gold": 6,
+    "min_dominant_gold": 9,
+    "min_core_slots_required": 3,
+    "description": "以白厄 + 刻律德菈为核心的 3.x 单核爆发体系；跨入 4.8/5.0 后需核心拐齐备且高金投入（≥6 金）方有一战之力。",
+    "slots": [
+      {
+        "role_label": "核心毁灭主C",
+        "required": true,
+        "core_ids": ["1408"],
+        "fallback_ids": [],
+        "investment_note": "白厄本体至少 0+1~2+1 才能在 4.8 环境维持斩杀线"
+      },
+      {
+        "role_label": "专属同谐专拐",
+        "required": true,
+        "core_ids": ["1412"],
+        "fallback_ids": ["1512"],
+        "investment_note": "刻律德菈为白厄核心拼图"
+      },
+      {
+        "role_label": "拉条充能二拐",
+        "required": false,
+        "core_ids": ["1313", "1512", "1415"],
+        "fallback_ids": ["1403", "1309"],
+        "investment_note": "星期日或知更鸟•晴歌提供关键行动与充能"
+      },
+      {
+        "role_label": "高容错生存",
+        "required": false,
+        "core_ids": ["1409", "1414"],
+        "fallback_ids": ["1217", "1203"],
+        "investment_note": "风堇或丹恒•腾荒保底生存"
+      }
+    ]
+  },
+  {
+    "id": "hysilens_dot_3x",
+    "name": "3.x 海瑟音 DOT 体系（高门槛·观望 5.2）",
+    "tier": "active",
+    "era": "3.x 后期（低金吃力）",
+    "min_viable_gold": 6,
+    "min_dominant_gold": 9,
+    "min_core_slots_required": 3,
+    "description": "海瑟音领衔的 DOT 队；4.8 环境下全员 0+0 低金（4 金）已很难打穿常规深渊，需 6 金以上配置或等待 5.2 爆料「卡芙卡 SP」体系焕新。",
+    "slots": [
+      {
+        "role_label": "现代 DOT 主核",
+        "required": true,
+        "core_ids": ["1410"],
+        "fallback_ids": [],
+        "investment_note": "海瑟音 0+0 偏低金，常规深渊较吃天气，需高配或等 5.2 新核心"
+      },
+      {
+        "role_label": "引爆核心",
+        "required": true,
+        "core_ids": ["1005"],
+        "fallback_ids": [],
+        "investment_note": "旧卡芙卡负责结算引爆，后续重点关注 5.2 爆料卡芙卡 SP"
+      },
+      {
+        "role_label": "三号 DOT / 强拐",
+        "required": false,
+        "core_ids": ["1307", "1512"],
+        "fallback_ids": ["1403", "1303"],
+        "investment_note": "黑天鹅 0+0 数值已偏老，需星魂/专武或顶配大拐托举"
+      },
+      {
+        "role_label": "生存位",
+        "required": false,
+        "core_ids": ["1414", "1409", "1217"],
+        "fallback_ids": ["1304", "1222"],
+        "investment_note": "丹恒•腾荒或藿藿保生存兼回能"
+      }
+    ]
+  },
+  {
+    "id": "legacy_super_break",
+    "name": "2.x 旧超击破体系（已退环境）",
+    "tier": "legacy",
+    "era": "2.x 历史体系",
+    "min_viable_gold": 99,
+    "min_dominant_gold": 99,
+    "min_core_slots_required": 4,
+    "description": "常规深渊血量膨胀下已明显退环境，切勿再追抽老流萤；仅作 5.0「我见奇旅」凑编队池，真爱击破请直接规划 5.0 流萤•末光或观望波提欧/乱破/灵砂加强。",
+    "slots": [
+      {
+        "role_label": "2.x 击破主C",
+        "required": true,
+        "core_ids": ["1310", "1317", "1315"],
+        "fallback_ids": [],
+        "investment_note": "老流萤已退环境；波提欧/乱破可观望 5.0 加强实装后表现"
+      },
+      {
+        "role_label": "击破效率拐",
+        "required": true,
+        "core_ids": ["1303"],
+        "fallback_ids": [],
+        "investment_note": "阮•梅"
+      },
+      {
+        "role_label": "超击破核心拐",
+        "required": true,
+        "core_ids": ["1225", "1321"],
+        "fallback_ids": ["8005"],
+        "investment_note": "忘归人 / 大丽花 / 同谐主"
+      },
+      {
+        "role_label": "击破生存",
+        "required": false,
+        "core_ids": ["1222"],
+        "fallback_ids": ["1301"],
+        "investment_note": "灵砂（5.0 加强） / 加拉赫"
+      }
+    ]
+  },
+  {
+    "id": "legacy_fua_2x",
+    "name": "2.x 旧追击体系（已退环境）",
+    "tier": "legacy",
+    "era": "2.x 历史体系",
+    "min_viable_gold": 99,
+    "min_dominant_gold": 99,
+    "min_core_slots_required": 4,
+    "description": "飞霄/托帕等 2.x 旧追击输出倍率已被 4.8 深渊大幅拉开，严禁再花星琼补抽，仅留作「我见奇旅」凑人数。",
+    "slots": [
+      {
+        "role_label": "2.x 追击主C",
+        "required": true,
+        "core_ids": ["1220", "1221", "1305"],
+        "fallback_ids": [],
+        "investment_note": "飞霄 / 云璃 / 真理医生"
+      },
+      {
+        "role_label": "追击副C",
+        "required": false,
+        "core_ids": ["1112"],
+        "fallback_ids": ["1224", "1223"],
+        "investment_note": "托帕&账账 / 巡猎三月七 / 貊泽"
+      },
+      {
+        "role_label": "老版同谐",
+        "required": false,
+        "core_ids": ["1309"],
+        "fallback_ids": [],
+        "investment_note": "老知更鸟（已进星夜长廊免费兑换）"
+      },
+      {
+        "role_label": "老版存护",
+        "required": false,
+        "core_ids": ["1304"],
+        "fallback_ids": [],
+        "investment_note": "老砂金"
+      }
+    ]
+  },
+  {
+    "id": "legacy_2x_3x_early",
+    "name": "2.x~早 3.x 黄泉 / 大黑塔旧核（已退环境）",
+    "tier": "legacy",
+    "era": "2.x~早 3.x 历史体系",
+    "min_viable_gold": 99,
+    "min_dominant_gold": 99,
+    "min_core_slots_required": 4,
+    "description": "黄泉与大黑塔（尤其虚构叙事即将在 5.0 下线）在现役深渊已显乏力，切勿再补抽旧核或老售后，仅用于「我见奇旅」充实 24 人练度池。",
+    "slots": [
+      {
+        "role_label": "旧世代主C",
+        "required": true,
+        "core_ids": ["1308", "1401"],
+        "fallback_ids": [],
+        "investment_note": "黄泉 / 大黑塔"
+      },
+      {
+        "role_label": "旧副C/虚无",
+        "required": false,
+        "core_ids": ["1218", "1314"],
+        "fallback_ids": ["1106", "1013"],
+        "investment_note": "椒丘 / 翡翠 / 佩拉 / 小黑塔"
+      },
+      {
+        "role_label": "辅助位",
+        "required": false,
+        "core_ids": ["1403", "1313"],
+        "fallback_ids": ["1006", "8007"],
+        "investment_note": "缇宝 / 星期日 / 银狼"
+      },
+      {
+        "role_label": "生存位",
+        "required": false,
+        "core_ids": ["1304", "1222"],
+        "fallback_ids": ["1414", "1301"],
+        "investment_note": "砂金 / 灵砂"
+      }
+    ]
+  }
+]

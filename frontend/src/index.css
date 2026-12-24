@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  background: radial-gradient(circle at top right, #192447 0%, #0b1020 55%, #070b16 100%);
+  min-height: 100vh;
+}
+
+/* Readable Markdown styling for AI plan output */
+.plan-markdown h2 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #f4d08a;
+  margin-top: 1.4rem;
+  margin-bottom: 0.6rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid rgba(244, 208, 138, 0.22);
+}
+
+.plan-markdown h3 {
+  font-size: 1.02rem;
+  font-weight: 600;
+  color: #bae6fd;
+  margin-top: 1rem;
+  margin-bottom: 0.4rem;
+}
+
+.plan-markdown p {
+  margin: 0.5rem 0;
+  line-height: 1.72;
+  color: #e2e8f0;
+}
+
+.plan-markdown ul,
+.plan-markdown ol {
+  margin: 0.5rem 0 0.8rem 1.25rem;
+  line-height: 1.72;
+}
+
+.plan-markdown ul {
+  list-style-type: disc;
+}
+
+.plan-markdown ol {
+  list-style-type: decimal;
+}
+
+.plan-markdown li {
+  margin: 0.25rem 0;
+  color: #e2e8f0;
+}
+
+.plan-markdown strong {
+  color: #fde68a;
+  font-weight: 600;
+}
+
+.plan-markdown blockquote {
+  border-left: 3px solid #f4d08a;
+  background: rgba(244, 208, 138, 0.08);
+  padding: 0.6rem 0.9rem;
+  border-radius: 0.5rem;
+  margin: 0.75rem 0;
+  color: #fef3c7;
+}
+
+.plan-markdown code {
+  background: rgba(148, 163, 184, 0.16);
+  padding: 0.1rem 0.35rem;
+  border-radius: 0.3rem;
+  font-size: 0.88em;
+  color: #7dd3fc;
+}
+
+.plan-markdown table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.8rem 0;
+  font-size: 0.9rem;
+}
+
+.plan-markdown th,
+.plan-markdown td {
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  padding: 0.45rem 0.65rem;
+  text-align: left;
+}
+
+.plan-markdown th {
+  background: rgba(30, 41, 59, 0.75);
+  color: #f4d08a;
+}

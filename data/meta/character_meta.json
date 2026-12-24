@@ -1,0 +1,344 @@
+{
+  "1511": {
+    "aliases": ["阿哈", "欢愉星神"],
+    "roles": ["main_dps", "support"],
+    "archetypes": ["elation_fleet"],
+    "sig_light_cone_id": "23065",
+    "key_investments": "4.x 欢愉体系顶点核心，队内欢愉角色越多收益越高，2 魂已具备极高上限",
+    "synergy_ids": ["1506", "1502", "1503", "1501", "1513", "8009"],
+    "summary": "4.x 欢愉战舰绝对核心，大幅加速「阿哈时刻」并抬升全队欢愉上限。"
+  },
+  "1506": {
+    "aliases": ["狼尊", "sp银狼", "银狼999"],
+    "roles": ["main_dps"],
+    "archetypes": ["elation_fleet"],
+    "sig_light_cone_id": "23057",
+    "key_investments": "4.x 顶级欢愉大C，0+1 即可发挥强力连动，2 魂爆发体验极佳",
+    "synergy_ids": ["1511", "1502", "1501", "1503", "8009"],
+    "summary": "欢愉体系高频爆发主C，与星神★阿哈、爻光、火花/真珠形成经典循环。"
+  },
+  "1502": {
+    "aliases": ["光"],
+    "roles": ["support", "sub_dps"],
+    "archetypes": ["elation_fleet"],
+    "sig_light_cone_id": "",
+    "key_investments": "欢愉队核心拐，提供欢愉度、笑点、全属性穿透并能拉动阿哈时刻",
+    "synergy_ids": ["1511", "1506", "1503", "1501", "1513"],
+    "summary": "欢愉战舰发动机，几乎绑定所有欢愉体系主C。"
+  },
+  "1503": {
+    "aliases": ["珠"],
+    "roles": ["sustain", "support"],
+    "archetypes": ["elation_fleet", "universal"],
+    "sig_light_cone_id": "23055",
+    "key_investments": "欢愉体系关键组件与生存保障，2 魂在欢愉队中表现非常强势",
+    "synergy_ids": ["1511", "1506", "1502", "1501", "1513"],
+    "summary": "冰欢愉核心组件，兼顾队内循环与欢愉联动，显著降低队伍配置门槛。"
+  },
+  "1501": {
+    "aliases": ["欢愉花火", "火欢愉"],
+    "roles": ["support", "sub_dps"],
+    "archetypes": ["elation_fleet"],
+    "sig_light_cone_id": "",
+    "key_investments": "与星神★阿哈、爻光、银狼LV.999 组成四欢愉高速连动铁三角",
+    "synergy_ids": ["1511", "1506", "1502", "1503"],
+    "summary": "4.x 火欢愉连动核心，纯欢愉战舰的重要拼图。"
+  },
+  "1513": {
+    "aliases": ["sp砂金", "戏浪砂金", "欢愉砂金"],
+    "roles": ["sustain", "main_dps"],
+    "archetypes": ["elation_fleet"],
+    "sig_light_cone_id": "",
+    "key_investments": "4.8 下半复刻（2027/01/13–02/01）；兼顾强护盾与欢愉输出，补齐欢愉生存/输出位或奇旅多队深度",
+    "synergy_ids": ["1511", "1502", "1503", "1512", "8009"],
+    "summary": "4.8 下半复刻的量子欢愉盾C，兼具生存容错与欢愉爆发。"
+  },
+  "1512": {
+    "aliases": ["sp知更鸟", "晴歌", "记忆知更鸟"],
+    "roles": ["support"],
+    "archetypes": ["zzz_basic_burst", "fate_and_4x_carry", "elation_fleet", "finality_reverse_break", "universal"],
+    "sig_light_cone_id": "",
+    "key_investments": "4.8 上半复刻（至 2027/01/13）；当前 4.8~5.0 最顶级泛用记忆大拐（全队拉条/双暴/无视防御），泛用度极高",
+    "synergy_ids": ["1514", "1515", "1601", "1602", "1513", "1510"],
+    "summary": "4.8 上半复刻的现役最强泛用辅助之一，几乎通吃 4.x 与 5.0 绝大多数强队。"
+  },
+  "1514": {
+    "aliases": ["艾莲乔", "鲨鱼妹"],
+    "roles": ["main_dps"],
+    "archetypes": ["zzz_basic_burst"],
+    "sig_light_cone_id": "23066",
+    "key_investments": "4.8 全版本联动 UP（至 2027/02/01）；配合白送的耀嘉音与知更鸟•晴歌组成 4.8 T0 短轴爆发队，联动池复刻不确定性高",
+    "synergy_ids": ["1515", "1512", "1409", "1414", "1503"],
+    "summary": "4.8 绝区零联动冰毁灭强普主C，与免费赠送的耀嘉音高度绑定。"
+  },
+  "1515": {
+    "aliases": ["耀佳音", "嘉音"],
+    "roles": ["support"],
+    "archetypes": ["zzz_basic_burst", "universal"],
+    "sig_light_cone_id": "23067",
+    "key_investments": "4.8 活动直接免费白送本体！零氪/平民无需强追星魂，1 魂给普攻 24% 真实伤害主要利好艾莲等强普主C",
+    "synergy_ids": ["1514", "1512", "1409", "1414", "1213"],
+    "summary": "4.8 白送限定量子同谐，结界 32% 全敌易伤 + 普攻增伤/附加伤，艾莲绝对专辅。"
+  },
+  "1601": {
+    "aliases": ["流萤sp", "末光流萤", "终末流萤"],
+    "roles": ["main_dps"],
+    "archetypes": ["finality_reverse_break"],
+    "sig_light_cone_id": "23068",
+    "key_investments": "[5.0 测试服] 5.0 主推火·终末逆击破大C，预计 2027 年 2 月上旬上线，开启 5.0 终末新体系（数值以正式服为准）",
+    "synergy_ids": ["8011", "1321", "1222", "1512", "1602", "1409"],
+    "summary": "[5.0 测试服] 终末•逆击破主推核心，依靠队友削韧叠【萤火】释放高爆发终结技。"
+  },
+  "1602": {
+    "aliases": ["米哈伊尔"],
+    "roles": ["support"],
+    "archetypes": ["finality_reverse_break", "fate_and_4x_carry", "universal"],
+    "sig_light_cone_id": "23069",
+    "key_investments": "[5.0 测试服] 5.0 物理同谐大拐，战技双片场回能/回终末能 + 终结技全队 25% 全属性抗性穿透，极可能成为 5.x 基石辅助",
+    "synergy_ids": ["1601", "1510", "1512", "1409", "8011"],
+    "summary": "[5.0 测试服] 兼具开拓回能与终末充能的跨体系物理同谐大拐，保值潜力极高。"
+  },
+  "8011": {
+    "aliases": ["终末主"],
+    "roles": ["support", "sub_dps"],
+    "archetypes": ["finality_reverse_break"],
+    "sig_light_cone_id": "",
+    "key_investments": "[5.0 测试服] 5.0 主线免费解锁的开拓者新形态，终末体系免费核心拼图（注意与欢愉主/记忆主/同谐主上场互斥）",
+    "synergy_ids": ["1601", "1321", "1222", "1602"],
+    "summary": "[5.0 测试服] 风属性终末命途开拓者，5.0 终末体系低金标配队友。"
+  },
+  "8009": {
+    "aliases": ["欢愉主"],
+    "roles": ["support", "sub_dps"],
+    "archetypes": ["elation_fleet"],
+    "sig_light_cone_id": "",
+    "key_investments": "免费已实装欢愉命途开拓者，欢愉队灵活拼图（注意与记忆/同谐/未来终末主上场互斥）",
+    "synergy_ids": ["1511", "1506", "1502", "1503", "1513"],
+    "summary": "雷属性欢愉开拓者，可用于欢愉队补位或奇旅分队。"
+  },
+  "1508": {
+    "aliases": ["凛"],
+    "roles": ["main_dps", "sub_dps"],
+    "archetypes": ["fate_and_4x_carry"],
+    "sig_light_cone_id": "",
+    "key_investments": "与 Archer 组成性价比极高的低金通解队，已拥有即可在「我见奇旅」与深渊稳定发力",
+    "synergy_ids": ["1015", "1512", "1306", "1414"],
+    "summary": "Fate 联动量子智识，与红A（Archer）联动顺滑，低金实战表现优异。"
+  },
+  "1015": {
+    "aliases": ["红A", "卫宫"],
+    "roles": ["main_dps"],
+    "archetypes": ["fate_and_4x_carry"],
+    "sig_light_cone_id": "",
+    "key_investments": "与远坂凛搭配手感流畅，1 魂+专武已有扎实输出，适合作为奇旅与常规深渊主力之一",
+    "synergy_ids": ["1508", "1512", "1306", "1414", "1313"],
+    "summary": "Fate 联动量子巡猎主C，搭配远坂凛循环丝滑。"
+  },
+  "1414": {
+    "aliases": ["腾荒", "丹恒存护"],
+    "roles": ["sustain"],
+    "archetypes": ["elation_fleet", "zzz_basic_burst", "fate_and_4x_carry", "universal"],
+    "sig_light_cone_id": "",
+    "key_investments": "3.x~4.x 顶级现役物理存护生存位，泛用性极高，在「我见奇旅」多队环境下非常吃香",
+    "synergy_ids": ["1514", "1515", "1508", "1015", "1410"],
+    "summary": "现役强力物理存护生存位，高难高压环境保人极其稳健。"
+  },
+  "1409": {
+    "aliases": ["堇"],
+    "roles": ["sustain", "support"],
+    "archetypes": ["remembrance_late3x", "zzz_basic_burst", "finality_reverse_break", "universal"],
+    "sig_light_cone_id": "",
+    "key_investments": "3.x~5.0 全能顶级记忆生存位，艾莲队、流萤•末光队、记忆舰队官方推荐通用最优生存之一",
+    "synergy_ids": ["1407", "1413", "1415", "1514", "1515", "1601"],
+    "summary": "顶级记忆生存位，在 4.8 与 5.0 多个主流体系中依然保值。"
+  },
+  "1415": {
+    "aliases": ["涟"],
+    "roles": ["support"],
+    "archetypes": ["remembrance_late3x", "universal"],
+    "sig_light_cone_id": "",
+    "key_investments": "记忆体系核心强拐，也常作为艾莲/终末等队伍的优质备选辅助",
+    "synergy_ids": ["1407", "1413", "1409", "1408"],
+    "summary": "3.x 后期顶级冰记忆辅助，在记忆舰队与奇旅多队编排中价值突出。"
+  },
+  "1410": {
+    "aliases": ["海"],
+    "roles": ["main_dps"],
+    "archetypes": ["new_dot_3x"],
+    "sig_light_cone_id": "",
+    "key_investments": "现代 DOT 体系核心，可配合已有卡芙卡/黑天鹅在「我见奇旅」打对策，后续关注 5.2 卡芙卡 SP 爆料",
+    "synergy_ids": ["1005", "1307", "1512", "1414"],
+    "summary": "物理虚无现代 DOT 主C，大幅盘活既有卡黑体系。"
+  },
+  "1321": {
+    "aliases": ["丽花"],
+    "roles": ["support"],
+    "archetypes": ["finality_reverse_break", "legacy_super_break"],
+    "sig_light_cone_id": "",
+    "key_investments": "火虚无击破/终末核心辅助，在 5.0 测试服流萤•末光官方推荐配队中占据重要席位",
+    "synergy_ids": ["1601", "8011", "1222", "1310"],
+    "summary": "连接击破与 5.0 终末•逆击破体系的关键火虚无辅助。"
+  },
+  "1222": {
+    "aliases": ["砂", "灵"],
+    "roles": ["sustain", "sub_dps"],
+    "archetypes": ["finality_reverse_break", "legacy_super_break", "universal"],
+    "sig_light_cone_id": "23032",
+    "key_investments": "[5.0 即将加强] 在 4.8.51 测试服进入角色加强名单，同时是 5.0 流萤•末光官方推荐首选生存位",
+    "synergy_ids": ["1601", "8011", "1321", "1310"],
+    "summary": "高频群攻解控丰饶，5.0 迎来加强并无缝融入终末•逆击破体系。"
+  },
+  "1203": {
+    "aliases": ["棺材哥"],
+    "roles": ["sustain"],
+    "archetypes": ["universal"],
+    "sig_light_cone_id": "",
+    "key_investments": "[5.0 即将加强] 已拥有的玩家可关注 5.0 加强实装后在「我见奇旅」多队生存中的回暖表现",
+    "synergy_ids": ["1407", "1408"],
+    "summary": "低耗点高奶量丰饶，5.0 测试服已列入加强名单。"
+  },
+  "1403": {
+    "aliases": ["缇", "三小只"],
+    "roles": ["support"],
+    "archetypes": ["remembrance_late3x", "zzz_basic_burst", "fate_and_4x_carry", "universal"],
+    "sig_light_cone_id": "23038",
+    "key_investments": "3.x 顶级光环同谐，在 4.8/5.0「我见奇旅」多队环境下仍是极佳泛用插件（虚构下线后不必强抽补高魂）",
+    "synergy_ids": ["1407", "1401", "1514", "1601"],
+    "summary": "泛用光环同谐，在多队连战玩法中依旧保值好用。"
+  },
+  "1313": {
+    "aliases": ["周日", "日"],
+    "roles": ["support"],
+    "archetypes": ["remembrance_late3x", "fate_and_4x_carry", "universal"],
+    "sig_light_cone_id": "23034",
+    "key_investments": "单核拉条回能泛用拐，适合在「我见奇旅」里搭各类直伤/召唤队，无需再额外补星魂",
+    "synergy_ids": ["1408", "1402", "1015", "1508"],
+    "summary": "单体拉条+回能同谐，多队环境下依然有稳定就业面。"
+  },
+  "1309": {
+    "aliases": ["鸟", "老知更鸟", "物理鸟"],
+    "roles": ["support"],
+    "archetypes": ["legacy_fua_2x", "universal"],
+    "sig_light_cone_id": "23026",
+    "key_investments": "已进「星夜长廊」可免费兑换，切勿花星琼抽；已拥有 2+1 可在「我见奇旅」继续担任优秀副拐",
+    "synergy_ids": ["1220", "1304"],
+    "summary": "老版物理同谐，可从星夜长廊免费换取，已拥有可在奇旅发挥余热。"
+  },
+  "1225": {
+    "aliases": ["大停云", "停云sp"],
+    "roles": ["support", "sub_dps"],
+    "archetypes": ["legacy_super_break"],
+    "sig_light_cone_id": "23035",
+    "key_investments": "2.x 击破体系辅助，常规深渊不建议再追抽；可观察 5.0 加强波提欧/乱破与奇旅多队表现",
+    "synergy_ids": ["1310", "1317", "1315", "1303", "1222"],
+    "summary": "旧超击破虚韧性辅助，在 5.0 加强击破队或奇旅中仍有发挥余地。"
+  },
+  "1306": {
+    "aliases": ["老花火", "量子花"],
+    "roles": ["support"],
+    "archetypes": ["fate_and_4x_carry"],
+    "sig_light_cone_id": "23021",
+    "key_investments": "已进「星夜长廊」可免费兑换，切勿花星琼抽；已拥有可配 Archer 等耗点主C打奇旅",
+    "synergy_ids": ["1015", "1213"],
+    "summary": "产点暴伤拐，可在星夜长廊白嫖，配红A等耗点C仍有就业。"
+  },
+  "1303": {
+    "aliases": ["阮梅", "梅"],
+    "roles": ["support"],
+    "archetypes": ["legacy_super_break", "new_dot_3x", "universal"],
+    "sig_light_cone_id": "23019",
+    "key_investments": "2.x 泛用拐，不建议花星琼补抽；已拥有可在「我见奇旅」与 5.0 加强击破队中担任插件",
+    "synergy_ids": ["1310", "1315", "1317", "1601"],
+    "summary": "击破效率与抗穿辅助，老账号在奇旅多队环境中依然实用。"
+  },
+  "1304": {
+    "aliases": ["老砂金"],
+    "roles": ["sustain"],
+    "archetypes": ["legacy_fua_2x", "universal"],
+    "sig_light_cone_id": "23023",
+    "key_investments": "老版虚数存护，在「我见奇旅」凑 24 人多队生存时依然省心，不建议再花票补抽（想补欢愉盾请看 4.8 下半砂金•戏浪）",
+    "synergy_ids": ["1220", "1308"],
+    "summary": "老牌稳健护盾存护，在奇旅多队连战中仍是可靠生存替补。"
+  },
+  "1217": {
+    "aliases": ["藿"],
+    "roles": ["sustain", "support"],
+    "archetypes": ["new_dot_3x", "zzz_basic_burst", "universal"],
+    "sig_light_cone_id": "23017",
+    "key_investments": "老牌回能解控奶，已拥有在「我见奇旅」多队生存中很实用，不建议再花票抽",
+    "synergy_ids": ["1410", "1514", "1515"],
+    "summary": "兼具回能与高频解控的丰饶，在奇旅里依然有稳定出场率。"
+  },
+  "1310": {
+    "aliases": ["老流萤"],
+    "roles": ["main_dps"],
+    "archetypes": ["legacy_super_break"],
+    "sig_light_cone_id": "23025",
+    "key_investments": "2.x 老版流萤，当前深渊已吃力，切勿再追抽；喜爱流萤请直接留票给 5.0 测试服新形态「流萤•末光」",
+    "synergy_ids": ["1303", "1225", "1222", "8005"],
+    "summary": "2.x 旧超击破主C，仅建议奇旅凑人数；真爱流萤请直接规划 5.0 流萤•末光。"
+  },
+  "1308": {
+    "aliases": ["泉"],
+    "roles": ["main_dps"],
+    "archetypes": ["legacy_2x_3x_early"],
+    "sig_light_cone_id": "23024",
+    "key_investments": "2.x 老主C，4.8 深渊输出已明显掉队，严禁推荐补抽或补售后，仅作「我见奇旅」备选人头",
+    "synergy_ids": ["1218", "1106", "1006"],
+    "summary": "2.x 雷虚无老主C，常规深渊已退环境，仅用于奇旅充实编队池。"
+  },
+  "1401": {
+    "aliases": ["大塔"],
+    "roles": ["main_dps"],
+    "archetypes": ["legacy_2x_3x_early"],
+    "sig_light_cone_id": "23037",
+    "key_investments": "随着 5.0 虚构叙事下线，大黑塔核心优势场大幅缩水，不建议再追加投资，已拥有仅作奇旅冰/智识拼图",
+    "synergy_ids": ["1403", "1314", "1013"],
+    "summary": "早 3.x 群攻智识主C，虚构叙事下线后优先级下降，仅作奇旅拼图。"
+  },
+  "1220": {
+    "aliases": ["大将军"],
+    "roles": ["main_dps"],
+    "archetypes": ["legacy_fua_2x"],
+    "sig_light_cone_id": "23031",
+    "key_investments": "2.x 旧追击主C，已退环境，切勿推荐补抽，仅作奇旅风/巡猎备选",
+    "synergy_ids": ["1309", "1112", "1304"],
+    "summary": "2.x 追击老主C，当前高难已显乏力，仅用于奇旅凑编队。"
+  },
+  "1102": {
+    "aliases": ["希儿"],
+    "roles": ["main_dps"],
+    "archetypes": [],
+    "sig_light_cone_id": "",
+    "key_investments": "1.0 早期老角色且基本不再单独复刻，严禁在规划中推荐抽取",
+    "synergy_ids": [],
+    "summary": "1.0 早期量子巡猎，已退环境且无复刻排期，仅作奇旅备选人头。"
+  },
+  "8005": {
+    "aliases": ["同谐主"],
+    "roles": ["support"],
+    "archetypes": ["legacy_super_break"],
+    "sig_light_cone_id": "",
+    "key_investments": "免费满魂，与记忆主/欢愉主/5.0终末主互斥",
+    "synergy_ids": ["1310", "1303"],
+    "summary": "免费虚数同谐开拓者，注意深渊双队开拓者互斥。"
+  },
+  "8007": {
+    "aliases": ["记忆主"],
+    "roles": ["support"],
+    "archetypes": ["remembrance_late3x", "universal"],
+    "sig_light_cone_id": "",
+    "key_investments": "免费满魂，真伤+拉条泛用性强，注意与欢愉主/5.0终末主上场互斥",
+    "synergy_ids": ["1407", "1401", "1413"],
+    "summary": "免费冰记忆开拓者，多队奇旅与常规本实用泛用插件。"
+  },
+  "1301": {
+    "aliases": ["加叔"],
+    "roles": ["sustain"],
+    "archetypes": ["finality_reverse_break", "legacy_super_break", "universal"],
+    "sig_light_cone_id": "",
+    "key_investments": "顶级四星丰饶，在「我见奇旅」8~24 人多队连战中仍是极佳低成本生存位",
+    "synergy_ids": ["1601", "1310"],
+    "summary": "强力四星丰饶，产点高削韧，奇旅多队必备平民生存位。"
+  }
+}
